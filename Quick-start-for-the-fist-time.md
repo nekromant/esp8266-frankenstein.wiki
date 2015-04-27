@@ -36,9 +36,12 @@ cd ~/
 
 wget https://github.com/nekromant/antares/archive/experimental.zip
 
-mkdir ~/.antares
 
-unzip ./experimental.zip ~/.antares
+unzip ./experimental.zip
+
+mv ./antares-experimental ~/.antares
+
+cd ~/.antares
 
 sudo make install
 
