@@ -2,39 +2,67 @@ Installation on fresh Ubuntu:
 #Frankenstein firmware compilation Ubuntu
 #1. Walk around a bunch of rakes
 different pieces of toolchain require different dependecies 
+
 sudo apt-get install build-essential git flex bison gperf libtool texinfo libncurses5-dev ncurses-dev unrar autoconf automake gawk libexpat-dev python sed
+
 #2.kconfig-frontends
+cd ~/
+
 wget http://ymorin.is-a-geek.org/download/kconfig-frontends/kconfig-frontends-3.12.0.0.tar.bz2
-untar ./kconfig-frontends-3.12.0.0.tar.bz2
+
+tar -xf ./kconfig-frontends-3.12.0.0.tar.bz2
+
 cd kconfig-frontends-3.12.0.0
 ./bootstrap
+
 ./configure --prefix=/usr
+
 make 
+
 sudo make install
+
 cd ..
 #3. sdk latest version
 git clone https://github.com/pfalcon/esp-open-sdk.git
+
 cd esp-open-sdk
+
 make STANDALONE=y	
+
 cd ..
+
 #4. antares experimental branch
 cd ~/
+
 wget https://github.com/nekromant/antares/archive/experimental.zip
+
 mkdir ~/.antares
+
 unzip ./experimental.zip ~/.antares
+
 sudo make install
+
  echo "export ANTARES_INSTALL_DIR=~/.antares" >> ~/.bashrc
+
  make
+
  make build
-#and finally 
+
 #5. Frankensein
 git clone https://github.com/nekromant/esp8266-frankenstein.git
+
 cd esp8266-frankenstein
+
 ln -sf ~/.antares antares
+
 mkdir images
+
 make
+
 make
+
 make build
+
 
 
 
