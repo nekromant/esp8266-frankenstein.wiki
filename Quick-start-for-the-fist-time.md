@@ -18,7 +18,6 @@ cd esp-open-sdk
 make STANDALONE=y	
 cd ..
 #4. antares experimental branch
-#https://github.com/nekromant/antares/tree/experimental
 cd ~/
 wget https://github.com/nekromant/antares/archive/experimental.zip
 mkdir ~/.antares
