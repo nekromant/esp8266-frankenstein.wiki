@@ -3,7 +3,7 @@ Installation on fresh Ubuntu:
 #1. Walk around a bunch of rakes
 different pieces of toolchain require different dependecies 
 
-sudo apt-get install build-essential git flex bison gperf libtool texinfo libncurses5-dev ncurses-dev unrar autoconf automake gawk libexpat-dev python sed
+sudo apt-get install build-essential git flex bison gperf libtool libtool-bin texinfo libncurses5-dev ncurses-dev unrar autoconf automake gawk libexpat-dev python sed
 
 #2.kconfig-frontends
 cd ~/
@@ -62,7 +62,6 @@ make
 make
 
 make build
-
 
 
 
