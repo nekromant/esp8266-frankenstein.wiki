@@ -67,6 +67,31 @@ make build
 
 
 
-
-
-
+#5. all in one 
+sudo apt-get install build-essential git flex bison gperf libtool libtool-bin texinfo libncurses5-dev ncurses-dev unrar autoconf automake gawk libexpat-dev python sed
+cd ~/
+wget http://ymorin.is-a-geek.org/download/kconfig-frontends/kconfig-frontends-3.12.0.0.tar.bz2
+tar -xf ./kconfig-frontends-3.12.0.0.tar.bz2
+cd kconfig-frontends-3.12.0.0 ./bootstrap
+./configure --prefix=/usr
+make
+sudo make install
+cd ..
+git clone https://github.com/pfalcon/esp-open-sdk.git
+cd esp-open-sdk
+make STANDALONE=y
+cd ..
+cd ~/
+wget https://github.com/nekromant/antares/archive/experimental.zip
+unzip ./experimental.zip
+mv ./antares-experimental ~/.antares
+cd ~/.antares
+sudo make install
+echo "export ANTARES_INSTALL_DIR=~/.antares" >> ~/.bashrc
+git clone https://github.com/nekromant/esp8266-frankenstein.git
+cd esp8266-frankenstein
+ln -sf ~/.antares antares
+mkdir images
+make
+make
+make build
