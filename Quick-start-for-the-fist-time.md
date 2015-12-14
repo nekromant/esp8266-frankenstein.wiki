@@ -69,7 +69,7 @@ make build
 
 
 
-#5. all in one 
+#6. all in one 
 
      sudo apt-get install build-essential git flex bison gperf libtool libtool-bin texinfo libncurses5-dev ncurses-dev unrar autoconf automake gawk libexpat-dev python sed
      cd ~/
@@ -83,7 +83,6 @@ make build
      git clone https://github.com/pfalcon/esp-open-sdk.git
      cd esp-open-sdk
      make STANDALONE=y
-     cd ..
      cd ~/
      wget https://github.com/nekromant/antares/archive/experimental.zip
      unzip ./experimental.zip
