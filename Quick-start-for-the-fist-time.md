@@ -88,9 +88,10 @@ make build
      wget https://github.com/nekromant/antares/archive/experimental.zip
      unzip ./experimental.zip
      mv ./antares-experimental ~/.antares
-     cd ~/.antares
+     cd ~/.antares/bootstrap
      sudo make install
      echo "export ANTARES_INSTALL_DIR=~/.antares" >> ~/.bashrc
+     cd ~/
      git clone https://github.com/nekromant/esp8266-frankenstein.git
      cd esp8266-frankenstein
      ln -sf ~/.antares antares
