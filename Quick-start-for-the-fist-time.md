@@ -41,14 +41,16 @@ unzip ./experimental.zip
 
 mv ./antares-experimental ~/.antares
 
-cd ~/.antares
+cd ~/.antares/bootstrap
 
 sudo make install
 
- echo "export ANTARES_INSTALL_DIR=~/.antares" >> ~/.bashrc
+echo "export ANTARES_INSTALL_DIR=~/.antares" >> ~/.bashrc
 
 
 #5. Frankensein
+cd ~/
+
 git clone https://github.com/nekromant/esp8266-frankenstein.git
 
 cd esp8266-frankenstein
