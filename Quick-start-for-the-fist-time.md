@@ -23,6 +23,10 @@ sudo make install
 
 cd ..
 #3. sdk latest version
+Please make sure that the machine you use to build the toolchain has at least
+1G free RAM+swap (or more, which will speed up the build).
+
+
 git clone https://github.com/pfalcon/esp-open-sdk.git
 
 cd esp-open-sdk
@@ -46,6 +50,8 @@ cd ~/.antares/bootstrap
 sudo make install
 
 echo "export ANTARES_INSTALL_DIR=~/.antares" >> ~/.bashrc
+
+aproj update
 
 
 #5. Frankensein
@@ -89,6 +95,7 @@ make build
      mv ./antares-experimental ~/.antares
      cd ~/.antares/bootstrap
      sudo make install
+     aproj update
      echo "export ANTARES_INSTALL_DIR=~/.antares" >> ~/.bashrc
      cd ~/
      git clone https://github.com/nekromant/esp8266-frankenstein.git
